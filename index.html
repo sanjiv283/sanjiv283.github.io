@@ -2,27 +2,31 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sanjiv Shine Fernandas · Software and Systems</title>
 <meta name="description" content="Projects by Sanjiv Shine Fernandas, B.Tech CSE student at VIT Vellore: web, FPGA and network measurement.">
-<style>:root{--c:#00f0ff;--m:#ff2a6d;--y:#fcee0a;--bg:#07070f;--paper:#0d0f1e;--ink:#e8f7ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;font:16px/1.65 system-ui,sans-serif;color:var(--ink);background:linear-gradient(#1a234066 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#1a234066 1px,transparent 1px) 0 0/32px 32px,var(--bg);padding:24px 14px 80px}
-main,header{max-width:940px;margin:0 auto}
-h1,h2,h3,.bar,nav,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.win{background:var(--paper);border:1px solid var(--c);box-shadow:0 0 18px #00f0ff33;margin-bottom:24px;scroll-margin-top:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
-.bar{display:flex;justify-content:space-between;gap:8px;padding:8px 26px 8px 14px;border-bottom:1px solid var(--c);border-left:6px solid var(--y);color:var(--c);text-transform:uppercase;font-weight:700}
-.bar h2,.bar p{margin:0;font-size:1rem}.bar span{color:var(--m)}
-.body{padding:6px 22px}
-h1{font-size:clamp(1.9rem,6.5vw,3.4rem);line-height:1.15;margin:18px 0 6px;text-transform:uppercase;text-shadow:-3px 0 var(--m),3px 0 var(--c)}
-a{color:var(--c)}a:focus-visible{outline:2px solid var(--y);outline-offset:2px}b{color:var(--y)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:14px;padding:12px 0}
-article{border:1px solid #2a3566;border-top:3px solid var(--m);padding:0 16px;background:#0a0b18}
-article:hover{border-color:var(--c)}article h3{font-size:1.05rem;line-height:1.45}article ul{padding-left:18px}
-code{font-size:.72rem;color:var(--y);border:1px solid #fcee0a66;padding:1px 6px;white-space:nowrap}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:6px;overflow-x:auto;background:var(--bg);border-top:1px solid var(--c);padding:6px}
-nav a{flex:none;text-decoration:none;text-transform:uppercase;font-size:.8rem;padding:5px 12px;border:1px solid #2a3566}
-nav a:hover{border-color:var(--c)}</style></head><body>
-<header id="top" class="win"><div class="bar"><p>&gt; id_verified</p><span aria-hidden="true">//////</span></div><div class="body"><h1>Sanjiv Shine Fernandas</h1><p><b>SOFTWARE // SYSTEMS // NETWORKS</b><br>B.Tech CSE, VIT Vellore · Class of 2029</p></div></header>
-<main><section class="win" id="about"><div class="bar"><h2>about_me.log</h2><span aria-hidden="true">//////</span></div><div class="body"><p>I&#39;m a second-year Computer Science and Engineering undergraduate at VIT Vellore. I build projects across web applications, databases, FPGA logic and network measurement, and I&#39;m interested in how complex systems behave, fail and can be made secure. My long-term goal is to build a technology company.</p>
+<style>@font-face{font-family:'Chilanka';src:url(fonts/chilanka.ttf);font-display:swap}
+
+:root{--bg:#f1e9d5;--paper:#fbf6e8;--ink:#2a2c1d;--accent:#5d6b33;--line:#7c8a5c77;--link:#7a3b12;--head:'Chilanka',cursive;--glow:radial-gradient(circle at 100% 0,#7c8a5c44,transparent 45%)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:16px/1.65 system-ui,sans-serif;color:var(--ink);background:var(--glow),var(--bg);padding:16px 14px 80px}
+main,header{max-width:980px;margin:0 auto}
+header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;align-items:center;margin-bottom:36px;scroll-margin-top:12px}
+.poster{width:100%;max-width:440px;height:auto;margin:auto;border:1px solid var(--line);box-shadow:0 24px 60px #0008}
+h1,h2,h3{font-family:var(--head);font-weight:400}
+h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;margin:0 0 12px;color:var(--accent)}
+.win{margin-bottom:28px;scroll-margin-top:12px}
+.bar{border-bottom:1px solid var(--line);margin-bottom:6px}.bar h2{margin:0 0 4px;font-size:1.8rem;color:var(--accent);text-transform:capitalize}.bar span{display:none}
+a{color:var(--link)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;padding:12px 0}
+article{background:var(--paper);border:1px solid var(--line);border-top:6px double var(--accent);padding:0 18px;box-shadow:0 10px 24px #0003}
+article h3{font-size:1.25rem;line-height:1.5}article ul{padding-left:18px}
+code{font:.72rem ui-monospace,monospace;border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:6px;overflow-x:auto;background:var(--paper);border-top:1px solid var(--line);padding:8px}
+nav a{flex:none;text-decoration:none;font-size:.85rem;padding:4px 12px}
+</style></head><body>
+<header id="top">
+<div><img class="poster" width="1000" height="1500" src="img/poster.jpg" alt="Film-style poster featuring Sanjiv Shine Fernandas"></div>
+<div><h1>Sanjiv Shine Fernandas</h1><p><b>Software · Systems · Networks</b><br>B.Tech CSE, VIT Vellore · Class of 2029</p><p><a href="#selected">See the work ↓</a></p></div>
+</header>
+<main><section class="win" id="about"><div class="bar"><h2>About</h2><span aria-hidden="true">//////</span></div><div class="body"><p>I&#39;m a second-year Computer Science and Engineering undergraduate at VIT Vellore. I build projects across web applications, databases, FPGA logic and network measurement, and I&#39;m interested in how complex systems behave, fail and can be made secure. My long-term goal is to build a technology company.</p>
 </div></section><section class="win" id="selected"><div class="bar"><h2>Selected work</h2><span aria-hidden="true">//////</span></div><div class="body"><div class="grid"><article><h3>NovaOS 98 · <code>1st place, designathon</code> · <code>private repo</code></h3>
 <p>A Windows 98-style desktop built in the browser, made with my team. It won first place at the REDEFINE Designathon, GRAVITAS 2026.</p>
 <ul>
@@ -95,4 +99,4 @@ nav a:hover{border-color:var(--c)}</style></head><body>
 <li>First prize in presentation, sub-district level</li>
 </ul>
 </div></section><section class="win" id="connect"><div class="bar"><h2>Connect</h2><span aria-hidden="true">//////</span></div><div class="body"><p><a href="mailto:sanjivshine.fernandas@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/sanjiv-shine-6b2064371">LinkedIn</a> · <a href="https://github.com/sanjiv283">GitHub</a></p>
-</div></section></main><nav aria-label="Sections"><a href="#top">&gt; Home</a><a href="#about">About</a><a href="#selected">Work</a><a href="#technical">Toolkit</a><a href="#achievements">Achievements</a><a href="#connect">Connect</a></nav></body></html>
+</div></section></main><nav aria-label="Sections"><a href="#top">Home</a><a href="#about">About</a><a href="#selected">Work</a><a href="#technical">Toolkit</a><a href="#achievements">Achievements</a><a href="#connect">Connect</a></nav></body></html>
